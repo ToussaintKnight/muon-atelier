@@ -1,0 +1,44 @@
+# MUON-Atelier .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# Atelier working directory
+.atelier/
+current/
+
+# Capture artifacts (large files, regenerated)
+captures/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Playwright browsers (user should install locally)
+ms-playwright/
+
+# Logs
+*.log
